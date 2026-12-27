@@ -1,0 +1,13 @@
+order_id,order_date,product,category,quantity,unit_price,region,customer_rating
+1001,2026-01-03,Notebook,Stationery,3,45,North,5
+1002,2026-01-04,Pen,Stationery,10,10,South,4
+1003,2026-01-05,Water Bottle,Accessories,2,250,East,5
+1004,2026-01-06,Backpack,Bags,1,1200,West,4
+1005,2026-01-07,Pen,Stationery,5,10,North,3
+1006,2026-01-08,Notebook,Stationery,4,45,East,5
+1007,2026-01-09,Lunch Box,Accessories,2,180,South,4
+1008,2026-01-10,Backpack,Bags,1,1200,North,5
+1009,2026-01-11,Water Bottle,Accessories,3,250,West,4
+1010,2026-01-12,Notebook,Stationery,2,45,South,4
+1011,2026-01-13,Pen,Stationery,8,10,East,5
+1012,2026-01-14,Lunch Box,Accessories,1,180,West,3
